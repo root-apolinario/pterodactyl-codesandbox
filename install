@@ -84,7 +84,7 @@ EOF
 mkdir -p ./data/{database,var,nginx,certs,logs}
 
 # Subir os containers
-docker-compose up -d
+docker compose up -d
 
 # Criar usuário admin
-docker-compose run --rm panel php artisan p:user:make
+docker compose run --rm panel php artisan p:user:make
